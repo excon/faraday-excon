@@ -9,7 +9,7 @@ gem 'rspec', '~> 3.0'
 gem 'simplecov', '~> 0.22.0'
 
 gem 'multipart-parser', '~> 0.1.1'
-gem 'webmock', '~> 4.2'
+gem 'webmock', '~> 5.1'
 
 gem 'rubocop', '~> 1.93.0'
 gem 'rubocop-packaging', '~> 0.5'
